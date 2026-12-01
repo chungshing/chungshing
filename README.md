@@ -7,7 +7,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%23A89984?style=flat-square&amp;logo=linkedin&amp;logoColor=white)](https://www.linkedin.com/in/chungshinglai/)
 [![Email](https://img.shields.io/badge/email-%23A89984?style=flat-square&amp;logo=gmail&amp;logoColor=white)](mailto:chungshingg@gmail.com)
-[![Portfolio](https://img.shields.io/badge/portfolio-%23A89984?style=flat-square&logo=googlechrome&logoColor=white)](https://chungshing.github.io/portfolio-website/)
+[![Portfolio](https://img.shields.io/badge/portfolio-%23A89984?style=flat-square&logo=googlechrome&logoColor=white)](https://chungshing.github.io/)
 
 *Software Engineer · Building projects and exploring different areas of IT · Based in Singapore*
 
