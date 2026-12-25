@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=26&amp;duration=1900&amp;repeat=false&amp;color=ECA532&amp;center=true&amp;vCenter=true&amp;width=360&amp;height=52&amp;lines=~%2Fchungshing+%E2%96%8D" alt="~/chungshing ▍" />
+  <img src="./assets/profile-banner.svg" alt="Chung Shing — Software Engineer, Singapore" width="100%">
 </p>
-
-<p align="center"><strong>Software Engineer</strong> &nbsp;·&nbsp; Singapore</p>
 
 <p align="center">
   <a href="https://chungshing.github.io/"><img alt="portfolio" src="https://img.shields.io/badge/portfolio-FCD34D?style=flat-square"></a>
