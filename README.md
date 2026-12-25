@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Chung Shing — Software Engineer, Singapore. I build practical applications and enjoy understanding how things work. Stack: Java, Python, JavaScript, SQL, Spring, React, Next.js, Node.js, MongoDB, Git, Docker, Postman." width="100%">
+  <img src="./assets/profile-terminal.svg" alt="Chung Shing — Software Engineer, Singapore. I build practical applications and enjoy understanding how things work. Stack: Java, Python, JavaScript, SQL, Spring, React, Node.js, MySQL, PostgreSQL, MongoDB, Git, Docker, Postman." width="1200" height="520">
 </p>
 
 <p align="center">
